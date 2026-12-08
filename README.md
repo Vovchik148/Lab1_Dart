@@ -5,7 +5,7 @@
 
 ## Можливості
 
-- перегляд, додавання, редагування та видалення книг
+- перегляд, додавання та видалення книг
 - пошук (за назвою та автором) і сортування (за роком і назвою)
 - статуси книг: у планах, читаю, прочитано
 - імпорт книг з Open Library
@@ -44,10 +44,10 @@ https://openlibrary.org/search.json?q=dart&limit=10
 ## Структура проєкту
 
 ```
-bin/main.dart                     # консольне меню
-lib/models/                       # моделі Book, Author, enum ReadStatus
-lib/services/book_api_service.dart  # запити до API
-lib/services/book_search.dart     # пошук і сортування
-lib/repositories/book_repository.dart  # робота з data.json
-test/book_test.dart               # модульні тести
+bin/main.dart                         # консольне меню
+lib/models/                           # моделі Book, Author, Storable, ReadStatus
+lib/services/book_api_service.dart    # запити до API
+lib/services/book_search.dart         # пошук і сортування
+lib/repositories/book_repository.dart # робота з data.json
+test/book_test.dart                   # модульні тести
 ```

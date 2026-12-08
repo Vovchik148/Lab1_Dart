@@ -1,15 +1,13 @@
 name: lab_dart
-description: A sample command-line application.
+description: Консольний застосунок для обліку домашньої бібліотеки книг.
 version: 1.0.0
-# repository: https://github.com/my_org/my_repo
+repository: https://github.com/Vovchik148/Lab1_Dart
 
 environment:
   sdk: ^3.13.4
 
-# Add regular dependencies here.
 dependencies:
   http: ^1.6.0
-  path: ^1.9.0
 
 dev_dependencies:
   lints: ^6.0.0
